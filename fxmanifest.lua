@@ -15,6 +15,16 @@ files {
     "web/app.js"
 }
 
+shared_scripts {
+    "config/general.lua",
+    "locales/pt.lua",
+    "locales/en.lua",
+    "locales/es.lua",
+    "locales/fr.lua",
+    "locales/pl.lua",
+    "shared/locale.lua"
+}
+
 client_scripts {
     "client/main.lua"
 }
@@ -32,7 +42,9 @@ dependencies {
 }
 
 escrow_ignore {
+    "config/*.lua",
     "config/*.js",
+    "locales/*.lua",
     "README.md",
     "README.pt-BR.md",
     "LICENSE.md"
