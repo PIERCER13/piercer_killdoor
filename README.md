@@ -1,4 +1,4 @@
-<div align="center">
+﻿<div align="center">
 
 # 🛡️ piercer_killdoor
 
@@ -76,7 +76,7 @@ All commands can be executed via the **Server Console / txAdmin Live Console** o
 
 ## ⚙️ Configuration
 
-The `config.js` file allows complete customization of the scanner:
+The `config/server.js` file allows complete customization of the scanner:
 
 - `Permissions`: Admin groups for vRP (`admin.permissao`), QBCore (`admin`), ACE (`killdoor.admin`), or direct identifiers (`license:...`, `discord:...`).
 - `Detection.ProtectedFolders`: Directories where isolated XOR codes will not be touched (e.g., `artifacts`, `citizen`, `monitor`, `screenshot-basic`).
@@ -89,3 +89,5 @@ The `config.js` file allows complete customization of the scanner:
 ## 📋 License & Support
 
 Engineered for maximum FiveM server security and integrity. Questions or suggestions? Join our Discord: https://discord.gg/framezerodevelopment
+
+See [LICENSE.md](LICENSE.md) for commercial licensing terms.
