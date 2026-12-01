@@ -11,5 +11,5 @@
 
 Config = Config or {}
 
--- Idioma / Language: "pt-br" | "en" | "es" | "fr" | "pl"
-Config.Locale = "pt-br"
+-- Idioma / Language: "pt" | "en" | "es" | "fr" | "pl"
+Config.Locale = "pt"
