@@ -1,4 +1,4 @@
-<div align="center">
+﻿<div align="center">
 
 # 🛡️ piercer_killdoor
 
@@ -76,7 +76,7 @@ Todos os comandos podem ser executados pelo **Console do Servidor / Live Console
 
 ## ⚙️ Configuração
 
-O arquivo `config.js` permite personalizar totalmente o comportamento do scanner:
+O arquivo `config/server.js` permite personalizar totalmente o comportamento do scanner:
 
 - `Permissions`: Grupos de permissão para vRP (`admin.permissao`), QBCore (`admin`), ACE (`killdoor.admin`) ou identificadores diretos (`license:...`, `discord:...`).
 - `Detection.ProtectedFolders`: Pastas onde códigos XOR isolados não serão apagados automaticamente (ex: `artifacts`, `citizen`, `monitor`, `screenshot-basic`).
@@ -89,3 +89,5 @@ O arquivo `config.js` permite personalizar totalmente o comportamento do scanner
 ## 📋 Licença e Suporte
 
 Desenvolvido para máxima segurança e integridade de servidores FiveM. Dúvidas ou sugestões? Junte-se ao nosso Discord: https://discord.gg/framezerodevelopment
+
+Consulte [LICENSE.md](LICENSE.md) para os termos de licença comercial.
