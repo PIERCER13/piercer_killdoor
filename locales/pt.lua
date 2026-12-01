@@ -6,7 +6,7 @@
 ]]
 
 Locales = Locales or {}
-Locales["pt-br"] = {
+Locales["pt"] = {
     noPermission = "Você não tem permissão para abrir o KillDoor.",
     scanStarted = "Varredura de segurança iniciada...",
     scanFinished = "Varredura concluída.",
