@@ -1,4 +1,4 @@
-﻿--[[
+--[[
     PIERCER KILLDOOR - TEXTOS EM PORTUGUÊS / PORTUGUESE TEXTS
 
     [PT] Arquivo aberto. Mude só o texto depois do "=". Mantenha os %s e %d.
