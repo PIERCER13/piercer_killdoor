@@ -1,4 +1,4 @@
-fx_version "cerulean"
+﻿fx_version "cerulean"
 game "gta5"
 lua54 "yes"
 
@@ -11,8 +11,8 @@ ui_page "web/index.html"
 
 files {
     "web/index.html",
-    "web/style.css",
-    "web/app.js"
+    "web/css/style.css",
+    "web/js/app.js"
 }
 
 shared_scripts {
