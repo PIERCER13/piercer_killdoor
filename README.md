@@ -86,6 +86,21 @@ The `config/server.js` file allows complete customization of the scanner:
 
 ---
 
+## 📁 Folder structure
+
+```
+client/    interface bridge
+server/    framework.lua (permissions and notices) and scanner.js
+shared/    locale.lua
+config/    general.lua and server.js (open)
+locales/   pt, en, es, fr, pl notices
+web/       interface (css/, js/)
+```
+
+`Config.Locale` (`config/general.lua`) sets the language of in-game notices. The interface has its own PT/EN switch; console output and the report are in Portuguese.
+
+---
+
 ## 📋 License & Support
 
 Engineered for maximum FiveM server security and integrity. Questions or suggestions? Join our Discord: https://discord.gg/framezerodevelopment
