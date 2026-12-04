@@ -3,4 +3,4 @@
 local aliases = { ptbr = "pt", ["pt-br"] = "pt", eng = "en", ["en-us"] = "en" }
 local wanted = tostring((Config and (Config.Locale or Config.Language)) or "pt"):lower()
 Config = Config or {}
-Config.Text = Locales[aliases[wanted] or wanted] or Locales["pt"]
+Config.Text = setmetatable(Locales[aliases[wanted] or wanted] or Locales["pt"], { __index = Locales["pt"] })
