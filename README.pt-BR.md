@@ -86,6 +86,21 @@ O arquivo `config/server.js` permite personalizar totalmente o comportamento do 
 
 ---
 
+## 📁 Estrutura de pastas
+
+```
+client/    ponte da interface
+server/    framework.lua (permissões e avisos) e scanner.js
+shared/    locale.lua
+config/    general.lua e server.js (abertos)
+locales/   avisos em pt, en, es, fr, pl
+web/       interface (css/, js/)
+```
+
+`Config.Locale` (`config/general.lua`) define o idioma dos avisos no jogo. A interface tem seu próprio seletor PT/EN; o console e o relatório são em português.
+
+---
+
 ## 📋 Licença e Suporte
 
 Desenvolvido para máxima segurança e integridade de servidores FiveM. Dúvidas ou sugestões? Junte-se ao nosso Discord: https://discord.gg/framezerodevelopment
