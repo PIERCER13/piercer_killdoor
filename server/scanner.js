@@ -810,6 +810,15 @@ function generateAndSaveReport() {
     }
 }
 
+// texto de locales/ no idioma de Config.Locale
+function localeText(key, fallback) {
+    try {
+        return global.exports[RESOURCE_NAME].GetText(key) || fallback;
+    } catch (e) {
+        return fallback;
+    }
+}
+
 function notifyUser(source, msg, kind = 'info') {
     if (!source || source === 0) return;
     try {
@@ -837,7 +846,7 @@ function checkPermission(source) {
 RegisterCommand(Config.ConsoleCommand, (source, args) => {
     if (!checkPermission(source)) {
         if (source > 0) {
-            notifyUser(source, 'Você não tem permissão para usar o Piercer KillDoor.', 'danger');
+            notifyUser(source, localeText('noPermission', 'Você não tem permissão para abrir o KillDoor.'), 'danger');
         }
         return;
     }
@@ -917,7 +926,7 @@ RegisterCommand(Config.ConsoleCommand, (source, args) => {
 onNet('piercer_killdoor:requestOpen', () => {
     const src = global.source;
     if (!checkPermission(src)) {
-        notifyUser(src, 'Sem permissão de administrador.', 'danger');
+        notifyUser(src, localeText('noPermission', 'Sem permissão de administrador.'), 'danger');
         return;
     }
     activeUiClients.add(src);
