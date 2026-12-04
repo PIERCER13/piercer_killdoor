@@ -19,6 +19,11 @@ CreateThread(function()
     end
 end)
 
+-- o scanner (JS) busca aqui os textos de locales/
+exports('GetText', function(key)
+    return Config.Text[key]
+end)
+
 exports('GetDetectedFramework', function()
     return detectedFramework
 end)
