@@ -797,9 +797,7 @@ svg {
     background: #55556c;
 }
 
-/* =====================================================================================
-   framezero UI v2 — roxo, compacto, cantos arredondados (sobrepõe o tema anterior)
-   ===================================================================================== */
+/* framezero UI v2 — roxo, compacto, cantos arredondados (sobrepõe o tema anterior) */
 :root {
     --ac: #8b5cf6; --ac-soft: rgba(139,92,246,.2); --ac-text: #c4b5fd;
     --ln: rgba(255,255,255,.07); --deep: rgba(0,0,0,.5); --mut: rgba(255,255,255,.45);
